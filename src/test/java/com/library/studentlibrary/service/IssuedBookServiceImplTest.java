@@ -27,7 +27,7 @@ import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-/** Unit-тести бізнес-логіки видачі/повернення (без БД). */
+/** Unit-тести бізнес-логіки видачі/повернення (без БД, з Mockito). */
 @ExtendWith(MockitoExtension.class)
 class IssuedBookServiceImplTest {
 
